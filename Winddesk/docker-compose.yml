@@ -1,0 +1,9 @@
+services:
+  wind-desk:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: 8000
+      ELEXON_CACHE_SECONDS: 900
+    restart: unless-stopped
